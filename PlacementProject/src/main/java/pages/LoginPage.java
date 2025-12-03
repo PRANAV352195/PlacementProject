@@ -7,12 +7,12 @@ import org.openqa.selenium.support.PageFactory;
 
 public class LoginPage {
 	
-	 public WebDriver driver;//throughout access
+	 public WebDriver driver;//throughout accesss
 	
 	 public LoginPage(WebDriver driver) {//created consructor
 			
 			
-			this.driver=driver; //instance variable
+			this.driver=driver; //instance variabl
 			PageFactory.initElements(driver, this);
 			
 			
